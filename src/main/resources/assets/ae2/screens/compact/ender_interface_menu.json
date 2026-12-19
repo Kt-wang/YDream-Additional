@@ -1,0 +1,20 @@
+{
+  "includes": ["../ender_interface_menu.json"],
+  "background": {
+    "texture": "ydream_additional:textures/gui/compact/ender_interface_menu.png",
+    "srcRect": [0, 0, 176, 235]
+  },
+  "slots": {
+    "PROCESSING_INPUTS": {"left": 8, "top": 116, "grid": "BREAK_AFTER_9COLS"},
+    "PLAYER_INVENTORY": {"left": 8, "top": 155, "grid": "BREAK_AFTER_9COLS"},
+    "PLAYER_HOTBAR": {"left": 8, "top": 212, "grid": "HORIZONTAL"}
+  },
+  "text": {
+    "absorb_slot_text": {"text": {"translate": "ydream_additional.menu.ender_interface.absorb_slot_text"}, "position": {"left": 8, "top": 105}},
+    "absorb_range": {"position": {"left": 139, "top": 102}}
+  },
+  "widgets": {
+    "add_range_button": {"right": 25, "top": 94},
+    "reduce_range_button": {"right": 60, "top": 94}
+  }
+}

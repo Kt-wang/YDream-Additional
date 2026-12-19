@@ -1,0 +1,7 @@
+{
+  "parent": "ydream_additional:block/me_ender_emitter/off_top",
+  "textures": {
+    "lamp": "ydream_additional:block/me_ender_transmitter/me_ender_transmitter_light_on",
+    "particle": "ydream_additional:block/me_ender_transmitter/me_ender_transmitter"
+  }
+}

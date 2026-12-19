@@ -1,0 +1,12 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ydream_additional:items/mirror_linker"
+  },
+  "overrides": [
+    {
+      "predicate": { "ydream_additional:bound": 1 },
+      "model": "ydream_additional:item/mirror_linker_bound"
+    }
+  ]
+}

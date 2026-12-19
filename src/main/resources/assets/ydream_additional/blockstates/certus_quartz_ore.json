@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "normal": { "model": "ydream_additional:certus_quartz_ore" },
+    "inventory": { "model": "ydream_additional:certus_quartz_ore" }
+  }
+}

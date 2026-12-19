@@ -1,0 +1,22 @@
+{
+  "includes": ["../me_redstone_clock_menu.json"],
+  "background": {
+    "texture": "ydream_additional:textures/gui/compact/me_redstone_clock_menu.png",
+    "srcRect": [0, 0, 176, 240]
+  },
+  "slots": {
+    "PLAYER_INVENTORY": {"left": 8, "top": 164, "grid": "BREAK_AFTER_9COLS"},
+    "PLAYER_HOTBAR": {"left": 8, "top": 219, "grid": "HORIZONTAL"}
+  },
+  "text": {
+    "dialog_title": {"text": {"translate": "block.ydream_additional.me_redstone_clock"}, "position": {"left": 21, "top": 4}},
+    "count_down_text": {"text": {"translate": "ydream_additional.menu.me_redstone_clock.text.count_down"}, "position": {"left": 8, "top": 15}},
+    "pulse_width_text": {"text": {"translate": "ydream_additional.menu.me_redstone_clock.text.pulse_width"}, "position": {"left": 8, "top": 89}}
+  },
+  "widgets": {
+    "level_count_hold": {"left": 20, "top": 25, "width": 138, "height": 62},
+    "level_count_hold_input": {"left": 23, "top": 50, "width": 103, "height": 12},
+    "level_pulse_width": {"left": 20, "top": 99, "width": 138, "height": 62},
+    "level_pulse_width_input": {"left": 23, "top": 124, "width": 103, "height": 12}
+  }
+}

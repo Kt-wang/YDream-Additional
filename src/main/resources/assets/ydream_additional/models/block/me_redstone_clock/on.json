@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "ydream_additional:block/me_redstone_clock/on/bottom",
+    "east": "ydream_additional:block/me_redstone_clock/on/left",
+    "north": "ydream_additional:block/me_redstone_clock/on/front",
+    "particle": "ydream_additional:block/me_redstone_clock/on/front",
+    "south": "ydream_additional:block/me_redstone_clock/on/back",
+    "up": "ydream_additional:block/me_redstone_clock/on/top",
+    "west": "ydream_additional:block/me_redstone_clock/on/right"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ydream_additional:items/ender_linker_bound"
+  }
+}

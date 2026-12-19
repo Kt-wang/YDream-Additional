@@ -1,0 +1,7 @@
+{
+  "parent": "ae2:item/cable_interface",
+  "textures": {
+    "front": "ydream_additional:block/integrated_interface/base",
+    "back": "ydream_additional:block/integrated_interface/back"
+  }
+}

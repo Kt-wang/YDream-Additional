@@ -1,0 +1,7 @@
+{
+  "textures": {
+    "crystal": "ydream_additional:block/me_ender_broadcaster/crystal_broadcasting",
+    "particle": "ydream_additional:block/me_ender_broadcaster/crystal_broadcasting"
+  },
+  "parent": "ydream_additional:block/me_ender_broadcaster/off_core"
+}

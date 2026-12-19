@@ -1,0 +1,1 @@
+{"energyCost":57600,"result":{"item":"appflux:energy_processor","count":36},"inputA":{"item":"appflux:charged_redstone","count":4},"inputB":{"type":"forge:ore_dict","ore":"blockRedstone","count":4},"inputC":{"type":"forge:ore_dict","ore":"blockSilicon","count":4}}

@@ -1,0 +1,55 @@
+{
+  "$schema": "schema.json",
+  "includes": [
+    "common/common.json",
+    "ydream_additional_util/back_button.json"
+  ],
+  "background": {
+    "texture": "ydream_additional:textures/gui/side_config_menu.png",
+    "textureWidth": 256,
+    "textureHeight": 256,
+    "srcRect": [
+      0,
+      0,
+      176,
+      132
+    ]
+  },
+  "text": {
+    "title": {
+      "text": {
+        "translate": "ydream_additional.menu.title.side_config_menu"
+      },
+      "position": {
+        "left": 21,
+        "top": 5
+      }
+    }
+  },
+  "widgets": {
+    "top_side_button": {
+      "left": 47,
+      "top": 23
+    },
+    "bottom_side_button": {
+      "left": 47,
+      "top": 89
+    },
+    "left_side_button": {
+      "left": 14,
+      "top": 56
+    },
+    "right_side_button": {
+      "left": 80,
+      "top": 56
+    },
+    "front_side_button": {
+      "left": 47,
+      "top": 56
+    },
+    "back_side_button": {
+      "left": 14,
+      "top": 89
+    }
+  }
+}

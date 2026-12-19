@@ -1,0 +1,11 @@
+{
+  "crank_music": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "ydream_additional:crank_music",
+        "stream": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "textures": {
+    "crystal": "ydream_additional:block/me_ender_broadcaster/crystal_off",
+    "particle": "ydream_additional:block/me_ender_broadcaster/crystal_off"
+  },
+  "elements": [
+    {"name": "prism_0", "from": [7.375, 3.75, 7.375], "to": [8.625, 4.75, 8.625], "faces": {"north": {"uv": [8, 10, 12, 12], "texture": "#crystal"}, "south": {"uv": [8, 10, 12, 12], "texture": "#crystal"}, "west": {"uv": [8, 10, 12, 12], "texture": "#crystal"}, "east": {"uv": [8, 10, 12, 12], "texture": "#crystal"}, "down": {"uv": [0, 4, 6, 10], "texture": "#crystal"}}, "rotation": {"axis": "y", "angle": 45, "origin": [8, 8, 8]}, "shade": false},
+    {"name": "prism_1", "from": [6.5, 4.75, 6.5], "to": [9.5, 6, 9.5], "faces": {"north": {"uv": [0, 13, 6, 16], "texture": "#crystal"}, "south": {"uv": [0, 13, 6, 16], "texture": "#crystal"}, "west": {"uv": [0, 13, 6, 16], "texture": "#crystal"}, "east": {"uv": [0, 13, 6, 16], "texture": "#crystal"}, "down": {"uv": [0, 4, 6, 10], "texture": "#crystal"}}, "rotation": {"axis": "y", "angle": 45, "origin": [8, 8, 8]}, "shade": false},
+    {"name": "prism_2", "from": [5.5, 6, 5.5], "to": [10.5, 10, 10.5], "faces": {"north": {"uv": [0, 0, 6, 4], "texture": "#crystal"}, "south": {"uv": [0, 0, 6, 4], "texture": "#crystal"}, "west": {"uv": [6, 0, 12, 4], "texture": "#crystal"}, "east": {"uv": [6, 0, 12, 4], "texture": "#crystal"}, "up": {"uv": [0, 4, 6, 10], "texture": "#crystal"}, "down": {"uv": [0, 4, 6, 10], "texture": "#crystal"}}, "rotation": {"axis": "y", "angle": 45, "origin": [8, 8, 8]}, "shade": false},
+    {"name": "prism_3", "from": [6.5, 10, 6.5], "to": [9.5, 11.25, 9.5], "faces": {"north": {"uv": [0, 10, 6, 13], "texture": "#crystal"}, "south": {"uv": [0, 10, 6, 13], "texture": "#crystal"}, "west": {"uv": [0, 10, 6, 13], "texture": "#crystal"}, "east": {"uv": [0, 10, 6, 13], "texture": "#crystal"}, "up": {"uv": [0, 4, 6, 10], "texture": "#crystal"}}, "rotation": {"axis": "y", "angle": 45, "origin": [8, 8, 8]}, "shade": false},
+    {"name": "prism_4", "from": [7.375, 11.25, 7.375], "to": [8.625, 12.25, 8.625], "faces": {"north": {"uv": [8, 10, 12, 12], "texture": "#crystal"}, "south": {"uv": [8, 10, 12, 12], "texture": "#crystal"}, "west": {"uv": [8, 10, 12, 12], "texture": "#crystal"}, "east": {"uv": [8, 10, 12, 12], "texture": "#crystal"}, "up": {"uv": [0, 4, 6, 10], "texture": "#crystal"}}, "rotation": {"axis": "y", "angle": 45, "origin": [8, 8, 8]}, "shade": false}
+  ]
+}

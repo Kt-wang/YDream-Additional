@@ -1,0 +1,26 @@
+{
+  "$schema": "schema.json",
+  "includes": ["common/common.json", "ydream_additional_util/back_button.json"],
+  "background": {
+    "texture": "ydream_additional:textures/gui/band_white_list_manager_menu.png",
+    "textureWidth": 512,
+    "textureHeight": 512,
+    "srcRect": [0, 0, 363, 219]
+  },
+  "text": {
+    "title": {
+      "text": { "translate": "ydream_additional.menu.title.band_white_list_manager" },
+      "position": { "left": 8, "top": 6 }
+    }
+  },
+  "widgets": {
+    "whitelist_scrollbar": {
+      "left": 175,
+      "top": 19
+    },
+    "other_scrollbar": {
+      "left": 175,
+      "top": 19
+    }
+  }
+}

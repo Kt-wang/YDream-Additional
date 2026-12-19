@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "active=false,powered=false": { "model": "ydream_additional:me_ender_broadcaster/form" },
+    "active=false,powered=true":  { "model": "ydream_additional:me_ender_broadcaster/form" },
+    "active=true,powered=false": { "model": "ydream_additional:me_ender_broadcaster/form" },
+    "active=true,powered=true":  { "model": "ydream_additional:me_ender_broadcaster/form" },
+    "inventory": { "model": "ydream_additional:me_ender_broadcaster/item" }
+  }
+}

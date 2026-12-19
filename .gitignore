@@ -1,0 +1,21 @@
+# Gradle
+.gradle/
+**/build/
+!src/**/build/
+gradle-app.setting
+.gradletasknamecache
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Development runs and compiled output
+run/
+out/
+
+# IDE
+.project
+.classpath
+.idea/
+
+# Environment files
+.env
+*.env.local

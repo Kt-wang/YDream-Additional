@@ -1,0 +1,11 @@
+{
+  "$schema": "../schema.json",
+  "widgets": {
+    "machinePanel": { "left": 0, "top": 0 }
+  },
+  "palette": {
+    "DEFAULT_TEXT_COLOR": "#27363c",
+    "MUTED_TEXT_COLOR": "#526669",
+    "SELECTION_COLOR": "#95e2e1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "particle": "ydream_additional:block/circuit_board_etcher/off/front",
+    "down": "ydream_additional:block/circuit_board_etcher/off/bottom",
+    "up": "ydream_additional:block/circuit_board_etcher/off/top",
+    "north": "ydream_additional:block/circuit_board_etcher/off/front",
+    "south": "ydream_additional:block/circuit_board_etcher/off/back",
+    "west": "ydream_additional:block/circuit_board_etcher/off/left",
+    "east": "ydream_additional:block/circuit_board_etcher/off/right"
+  }
+}

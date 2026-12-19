@@ -1,0 +1,45 @@
+package ydream_additional.item.tools.resonating;
+
+import ae2.hooks.IntrinsicEnchantItem;
+import ydream_additional.item.tools.YDreamToolType;
+import ydream_additional.item.tools.IntrinsicEnchantment;
+import ydream_additional.item.tools.LinkableTool;
+import net.minecraft.client.util.ITooltipFlag;
+import net.minecraft.enchantment.Enchantment;
+import net.minecraft.init.Enchantments;
+import net.minecraft.item.ItemAxe;
+import net.minecraft.item.ItemStack;
+import net.minecraft.world.World;
+
+import javax.annotation.Nonnull;
+import java.util.List;
+
+public class ResonatingAxeItem extends ItemAxe implements LinkableTool, IntrinsicEnchantItem {
+
+    private final IntrinsicEnchantment intrinsicEnchantment =
+        new IntrinsicEnchantment(Enchantments.SHARPNESS, 3);
+
+    public ResonatingAxeItem() {
+        // ItemAxe's damage/speed arguments are the final attribute values, not bonuses:
+        // 15.0 damage shows as 16 in-game (+1 player base) and -1.0 attack speed is 3.0 swings/s.
+        super(YDreamToolType.RESONATING.getToolMaterial(), 15.0F, -1.0F);
+        setTranslationKey("resonating_axe");
+    }
+
+    @Override
+    public Integer getIntrinsicEnchantLevel(ItemStack stack, Enchantment enchantment) {
+        return intrinsicEnchantment.getLevel(enchantment);
+    }
+
+    @Override
+    public void addInformation(@Nonnull ItemStack stack, World world, @Nonnull List<String> tooltip,
+                               @Nonnull ITooltipFlag flag) {
+        super.addInformation(stack, world, tooltip, flag);
+        intrinsicEnchantment.appendHoverText(tooltip);
+    }
+
+    @Override
+    public boolean hasEffect(ItemStack stack) {
+        return true;
+    }
+}

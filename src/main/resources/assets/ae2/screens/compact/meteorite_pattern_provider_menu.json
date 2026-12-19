@@ -1,0 +1,19 @@
+{
+  "includes": ["../meteorite_pattern_provider_menu.json"],
+  "background": {
+    "texture": "ydream_additional:textures/gui/compact/meteorite_pattern_provider_menu.png",
+    "srcRect": [0, 0, 176, 235]
+  },
+  "slots": {
+    "ENCODED_PATTERN": {"left": 8, "top": 15, "grid": "BREAK_AFTER_9COLS"},
+    "STORAGE": {"left": 8, "top": 141, "grid": "HORIZONTAL"},
+    "PLAYER_INVENTORY": {"left": 8, "top": 160, "grid": "BREAK_AFTER_9COLS"},
+    "PLAYER_HOTBAR": {"left": 8, "top": 215, "grid": "HORIZONTAL"}
+  },
+  "text": {
+    "dialog_title": {"text": {"translate": "ydream_additional.menu.title.meteorite_pattern_provider"}, "position": {"left": 21, "top": 4}}
+  },
+  "widgets": {
+    "lockReason": {"left": 135, "top": 0}
+  }
+}

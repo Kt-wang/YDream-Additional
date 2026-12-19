@@ -1,0 +1,74 @@
+{
+  "$schema": "../../schema.json",
+  "includes": [
+    "pattern_encoding_terminal.json"
+  ],
+  "terminalStyle": {
+    "header": {
+      "texture": "ydream_additional:textures/gui/resonant_terminal.png",
+      "textureWidth": 256,
+      "textureHeight": 256,
+      "srcRect": [
+        0,
+        0,
+        195,
+        17
+      ]
+    },
+    "firstRow": {
+      "texture": "ydream_additional:textures/gui/resonant_terminal.png",
+      "textureWidth": 256,
+      "textureHeight": 256,
+      "srcRect": [
+        0,
+        17,
+        195,
+        18
+      ]
+    },
+    "row": {
+      "texture": "ydream_additional:textures/gui/resonant_terminal.png",
+      "textureWidth": 256,
+      "textureHeight": 256,
+      "srcRect": [
+        0,
+        35,
+        195,
+        18
+      ]
+    },
+    "lastRow": {
+      "texture": "ydream_additional:textures/gui/resonant_terminal.png",
+      "textureWidth": 256,
+      "textureHeight": 256,
+      "srcRect": [
+        0,
+        53,
+        195,
+        18
+      ]
+    },
+    "bottom": {
+      "texture": "ydream_additional:textures/gui/resonant_terminal.png",
+      "textureWidth": 256,
+      "textureHeight": 256,
+      "srcRect": [
+        0,
+        71,
+        195,
+        180
+      ]
+    }
+  },
+  "text": {
+    "crafting_grid_title": {
+      "text": {
+        "translate": "ydream_additional.gui.resonant_terminal.section"
+      },
+      "position": {
+        "left": 8,
+        "bottom": 177
+      }
+    }
+  }
+}

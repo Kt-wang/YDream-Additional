@@ -1,0 +1,1 @@
+{"energyCost": 14400, "result": {"item": "ydream_additional:resonating_processor", "count": 9}, "inputA": {"type": "forge:ore_dict", "ore": "storage_blocks_pure_crystal_resonating_crystal_block"}, "inputB": {"type": "forge:ore_dict", "ore": "storage_blocks_pure_crystal_meteor_crystal_block"}, "inputC": {"type": "forge:ore_dict", "ore": "blockSilicon"}}

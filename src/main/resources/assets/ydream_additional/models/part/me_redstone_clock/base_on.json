@@ -1,0 +1,7 @@
+{
+  "parent": "ae2:part/interface_base",
+  "textures": {
+    "front": "ydream_additional:block/me_redstone_clock/on/part/front",
+    "back": "ydream_additional:block/me_redstone_clock/on/part/back"
+  }
+}

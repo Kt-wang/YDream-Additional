@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "particle": "ydream_additional:block/entropy_variation_reaction_chamber/on/front",
+    "down": "ydream_additional:block/entropy_variation_reaction_chamber/on/bottom",
+    "up": "ydream_additional:block/entropy_variation_reaction_chamber/on/top",
+    "north": "ydream_additional:block/entropy_variation_reaction_chamber/on/front",
+    "south": "ydream_additional:block/entropy_variation_reaction_chamber/on/back",
+    "west": "ydream_additional:block/entropy_variation_reaction_chamber/on/left",
+    "east": "ydream_additional:block/entropy_variation_reaction_chamber/on/right"
+  }
+}

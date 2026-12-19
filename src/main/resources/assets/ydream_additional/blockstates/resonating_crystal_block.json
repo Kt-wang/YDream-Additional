@@ -1,0 +1,9 @@
+{
+  "variants": {
+    "normal": [
+      {"model": "ydream_additional:resonating_crystal_block"},
+      {"model": "ydream_additional:resonating_crystal_block_2"},
+      {"model": "ydream_additional:resonating_crystal_block_3"}
+    ]
+  }
+}

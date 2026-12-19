@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "particle": "ydream_additional:block/crystal_pulverizer/off/front",
+    "down": "ydream_additional:block/crystal_pulverizer/off/bottom",
+    "up": "ydream_additional:block/crystal_pulverizer/off/top",
+    "north": "ydream_additional:block/crystal_pulverizer/off/front",
+    "south": "ydream_additional:block/crystal_pulverizer/off/back",
+    "west": "ydream_additional:block/crystal_pulverizer/off/left",
+    "east": "ydream_additional:block/crystal_pulverizer/off/right"
+  }
+}

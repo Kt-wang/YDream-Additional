@@ -1,0 +1,7 @@
+{
+  "includes": ["../extended_resonating_pattern_provider_menu.json"],
+  "background": {
+    "texture": "ydream_additional:textures/gui/compact/extended_resonating_pattern_provider_menu.png",
+    "srcRect": [0, 0, 176, 235]
+  }
+}

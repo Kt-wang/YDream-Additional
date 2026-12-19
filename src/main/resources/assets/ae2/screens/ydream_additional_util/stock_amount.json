@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema.json",
+  "includes": ["../set_stock_amount.json", "panel.json"],
+  "background": {
+    "texture": "ydream_additional:textures/gui/stock_amount_menu.png",
+    "srcRect": [0, 0, 176, 138]
+  },
+  "text": {
+    "dialog_title": {
+      "text": { "translate": "gui.ae2.SelectAmount" },
+      "position": { "left": 21, "top": 5 }
+    }
+  },
+  "widgets": {
+    "amountToStockInput": { "left": 48, "top": 55, "width": 110, "height": 12 },
+    "amountToStockPreview": { "left": 20, "top": 108, "width": 94, "height": 12 },
+    "save": { "left": 120, "top": 104, "width": 38, "height": 20 }
+  }
+}

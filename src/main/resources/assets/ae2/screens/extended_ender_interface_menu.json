@@ -1,0 +1,146 @@
+{
+  "$schema": "schema.json",
+  "includes": [
+    "common/common.json",
+    "ydream_additional_util/panel.json",
+    "common/player_inventory.json",
+    "common/toolbox.json"
+  ],
+  "background": {
+    "texture": "ydream_additional:textures/gui/extended_ender_interface_menu.png",
+    "textureWidth": 512,
+    "textureHeight": 512,
+    "srcRect": [0, 0, 176, 266]
+  },
+  "slots": {
+    "CONFIG": {
+      "left": 8,
+      "top": 44,
+      "grid": "HORIZONTAL"
+    },
+    "STORAGE": {
+      "left": 8,
+      "top": 62,
+      "grid": "HORIZONTAL"
+    },
+    "PROCESSING_INPUTS": {
+      "left": 8,
+      "top": 114,
+      "grid": "BREAK_AFTER_9COLS"
+    },
+    "PLAYER_INVENTORY": {"left": 8, "top": 190, "grid": "BREAK_AFTER_9COLS"},
+    "PLAYER_HOTBAR": {"left": 8, "top": 246, "grid": "HORIZONTAL"}
+  },
+  "text": {
+    "dialog_title": {
+      "text": {
+        "translate": "block.ydream_additional.extended_ender_interface"
+      },
+      "position": {
+        "left": 21,
+        "top": 5
+      }
+    },
+    "interface_config": {
+      "text": {
+        "translate": "gui.ae2.Config"
+      },
+      "position": {
+        "left": 8,
+        "top": 16
+      }
+    },
+    "interface_stored_items": {
+      "text": {
+        "translate": "gui.ae2.StoredItems"
+      },
+      "position": {
+        "left": 8,
+        "top": 81
+      }
+    },
+    "absorb_slot_text": {
+      "text": {
+        "translate": "ydream_additional.menu.ender_interface.absorb_slot_text"
+      },
+      "position": {
+        "left": 8,
+        "top": 100
+      }
+    },
+    "absorb_range": {
+      "position": {"left": 141, "top": 98},
+      "align": "CENTER"
+    }
+  },
+  "widgets": {
+    "openPriority": {
+      "left": 152,
+      "top": -5,
+      "width": 20,
+      "height": 20
+    },
+    "amtButton1": {
+      "left": 8,
+      "top": 26,
+      "width": 16,
+      "height": 16
+    },
+    "amtButton2": {
+      "left": 26,
+      "top": 26,
+      "width": 16,
+      "height": 16
+    },
+    "amtButton3": {
+      "left": 44,
+      "top": 26,
+      "width": 16,
+      "height": 16
+    },
+    "amtButton4": {
+      "left": 62,
+      "top": 26,
+      "width": 16,
+      "height": 16
+    },
+    "amtButton5": {
+      "left": 80,
+      "top": 26,
+      "width": 16,
+      "height": 16
+    },
+    "amtButton6": {
+      "left": 98,
+      "top": 26,
+      "width": 16,
+      "height": 16
+    },
+    "amtButton7": {
+      "left": 116,
+      "top": 26,
+      "width": 16,
+      "height": 16
+    },
+    "amtButton8": {
+      "left": 134,
+      "top": 26,
+      "width": 16,
+      "height": 16
+    },
+    "amtButton9": {
+      "left": 152,
+      "top": 26,
+      "width": 16,
+      "height": 16
+    },
+    "add_range_button": {
+      "right": 25,
+      "top": 91
+    },
+    "reduce_range_button": {
+      "right": 60,
+      "top": 91
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "ae2:part/display_base",
+  "textures": {
+    "front": "ydream_additional:part/resonant_template_coding_terminal/base",
+    "particle": "ydream_additional:part/resonant_template_coding_terminal/base"
+  }
+}

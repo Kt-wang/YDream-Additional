@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "ydream_additional:block/simple_pattern_provider/alternate",
+    "east": "ydream_additional:block/simple_pattern_provider/alternate_arrow",
+    "north": "ydream_additional:block/simple_pattern_provider/alternate_arrow",
+    "particle": "ydream_additional:block/simple_pattern_provider/base",
+    "south": "ydream_additional:block/simple_pattern_provider/alternate_arrow",
+    "up": "ydream_additional:block/simple_pattern_provider/alternate_front",
+    "west": "ydream_additional:block/simple_pattern_provider/alternate_arrow"
+  }
+}

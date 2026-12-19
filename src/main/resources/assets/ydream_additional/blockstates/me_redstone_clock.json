@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "active=false": { "model": "ydream_additional:me_redstone_clock/off" },
+    "active=true": { "model": "ydream_additional:me_redstone_clock/on" }
+  }
+}

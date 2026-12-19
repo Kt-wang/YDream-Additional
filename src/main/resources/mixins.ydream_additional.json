@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "package": "ydream_additional.mixin",
+  "mixins": [
+    "CableBusBlockEntityMixin",
+    "GridNodeMixin",
+    "GrowthAcceleratorBlockEntityMixin",
+    "TileCrankMixin",
+    "CraftingCpuLogicMixin",
+    "PatternInventoryMixin",
+    "PatternProviderLogicAccessor",
+    "AEBaseTileMixin",
+    "AEBaseTileBlockMixin",
+    "AEBasePartMixin"
+  ],
+  "client": [
+    "InventoryPlayerMixin"
+  ],
+  "server": [],
+  "compatibilityLevel": "JAVA_25",
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
