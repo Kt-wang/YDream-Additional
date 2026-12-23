@@ -4,6 +4,7 @@ import ydream_additional.YDreamAdditional;
 import ydream_additional.Tags;
 import ydream_additional.block.aggregator.CrystalAggregatorBlock;
 import ydream_additional.block.crystal.CrystalGrowthChamberBlock;
+import ydream_additional.block.decoration.BlockFufu;
 import ydream_additional.block.drive.ResonatingDriveBlock;
 import ydream_additional.block.ender.EnderBroadcasterBlock;
 import ydream_additional.block.ender.EnderEmitterBlock;
@@ -18,8 +19,10 @@ import ydream_additional.block.clock.MERedstoneClockBlock;
 import ydream_additional.block.pulverizer.CrystalPulverizerBlock;
 import ydream_additional.block.resonating.ResonatingPatternProviderBlock;
 import ydream_additional.block.vibration.CrystalVibrationChamberBlock;
+import ydream_additional.item.ItemBlockFufu;
 
 import net.minecraft.block.Block;
+import net.minecraft.block.material.MapColor;
 import net.minecraft.block.material.Material;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemBlock;
@@ -79,6 +82,7 @@ public class YDreamBlocks {
     public static Block EX_INTEGRATED_INTERFACE_BLOCK;
     public static Block EX_RESONATING_PATTERN_PROVIDER_BLOCK;
     public static Block RESONATING_DRIVE_BLOCK;
+    public static BlockFufu YUZU_FUFU;
 
     @SubscribeEvent
     public static void registerExtraBlocks(RegistryEvent.Register<Block> event) {
@@ -97,6 +101,7 @@ public class YDreamBlocks {
         EX_RESONATING_PATTERN_PROVIDER_BLOCK = reg(event, new ydream_additional.block.resonating.ExtendedResonatingPatternProviderBlock(), "extended_resonating_pattern_provider");
         // 谐振ME驱动器（占位：无 TE/GUI，先让方块进世界）
         RESONATING_DRIVE_BLOCK = reg(event, new ResonatingDriveBlock(), "resonating_drive");
+        YUZU_FUFU = reg(event, new BlockFufu(MapColor.ADOBE, 12, 16, 11.5), "yuzu_fufu");
     }
 
     private static <T extends Block> T reg(RegistryEvent.Register<Block> evt, T block, String name) {
@@ -141,6 +146,7 @@ public class YDreamBlocks {
         regItem(event, EX_INTEGRATED_INTERFACE_BLOCK, "extended_integrated_interface");
         regItem(event, EX_RESONATING_PATTERN_PROVIDER_BLOCK, "extended_resonating_pattern_provider");
         regItem(event, RESONATING_DRIVE_BLOCK, "resonating_drive");
+        regCustomItem(event, new ItemBlockFufu(YUZU_FUFU), "yuzu_fufu");
     }
 
     private static void regItem(RegistryEvent.Register<Item> event, Block block, String name) {

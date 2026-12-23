@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "expression=0,facing=south": {"model": "ydream_additional:yuzu_fufu/smile"},
+    "expression=0,facing=west": {"model": "ydream_additional:yuzu_fufu/smile", "y": 90},
+    "expression=0,facing=north": {"model": "ydream_additional:yuzu_fufu/smile", "y": 180},
+    "expression=0,facing=east": {"model": "ydream_additional:yuzu_fufu/smile", "y": 270},
+    "expression=1,facing=south": {"model": "ydream_additional:yuzu_fufu/smug"},
+    "expression=1,facing=west": {"model": "ydream_additional:yuzu_fufu/smug", "y": 90},
+    "expression=1,facing=north": {"model": "ydream_additional:yuzu_fufu/smug", "y": 180},
+    "expression=1,facing=east": {"model": "ydream_additional:yuzu_fufu/smug", "y": 270},
+    "expression=2,facing=south": {"model": "ydream_additional:yuzu_fufu/happy"},
+    "expression=2,facing=west": {"model": "ydream_additional:yuzu_fufu/happy", "y": 90},
+    "expression=2,facing=north": {"model": "ydream_additional:yuzu_fufu/happy", "y": 180},
+    "expression=2,facing=east": {"model": "ydream_additional:yuzu_fufu/happy", "y": 270},
+    "expression=3,facing=south": {"model": "ydream_additional:yuzu_fufu/sleep"},
+    "expression=3,facing=west": {"model": "ydream_additional:yuzu_fufu/sleep", "y": 90},
+    "expression=3,facing=north": {"model": "ydream_additional:yuzu_fufu/sleep", "y": 180},
+    "expression=3,facing=east": {"model": "ydream_additional:yuzu_fufu/sleep", "y": 270}
+  }
+}

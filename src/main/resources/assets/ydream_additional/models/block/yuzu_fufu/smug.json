@@ -1,0 +1,4 @@
+{
+  "parent": "ydream_additional:block/yuzu_fufu/base",
+  "textures": { "face": "ydream_additional:block/yuzu_fufu/smug" }
+}

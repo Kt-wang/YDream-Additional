@@ -81,7 +81,7 @@ public class YDreamRecipeRegistry {
             "resonating_pattern_converter", "resonating_pattern_provider",
             "resonating_processor", "resonating_seed", "simple_pattern_provider",
             "simple_processor", "singularity", "slime_ball", "wireless_hub",
-            "ae2s_concurrent_processor"
+            "ae2s_concurrent_processor", "yuzu_fufu"
         };
         loadFiles("crystal_aggregator", discoverRecipeNames(machineDir("crystal_aggregator/"), aggregatorFallback),
             machineDir("crystal_aggregator/"), ctx);

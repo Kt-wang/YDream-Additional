@@ -1,0 +1,7 @@
+{
+  "energyCost": 16000,
+  "inputA": { "item": "minecraft:wool", "data": 1, "count": 4 },
+  "inputB": { "item": "minecraft:string", "count": 2 },
+  "inputC": { "item": "minecraft:red_flower", "data": 8, "count": 1 },
+  "result": { "item": "ydream_additional:yuzu_fufu", "data": 0, "count": 1 }
+}

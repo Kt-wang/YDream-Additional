@@ -1,6 +1,7 @@
 package ydream_additional.core;
 
 import ydream_additional.Tags;
+import ydream_additional.block.decoration.BlockFufu;
 import ydream_additional.client.render.EnderBroadcasterTESR;
 import ydream_additional.client.render.EnderEmitterTESR;
 import ydream_additional.tile.ender.TileEnderBroadcaster;
@@ -86,6 +87,13 @@ public class AppEngClient extends AppEngServer {
                 }
                 ModelResourceLocation mrl = new ModelResourceLocation(rl, "inventory");
                 ModelLoader.setCustomModelResourceLocation(item, 0, mrl);
+                // 背包、手持和头盔槽共用表情编号，默认表情使用方块注册名。
+                if (block instanceof BlockFufu) {
+                    for (int expression = 1; expression < BlockFufu.EXPRESSION_COUNT; expression++) {
+                        ResourceLocation model = new ResourceLocation(rl.getNamespace(), rl.getPath() + "_" + expression);
+                        ModelLoader.setCustomModelResourceLocation(item, expression, new ModelResourceLocation(model, "inventory"));
+                    }
+                }
             }
         }
         // Register item models for all standalone items
